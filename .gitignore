@@ -1,0 +1,12 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Derleme çıktıları
+[Bb]in/
+[Oo]bj/
+
+# NuGet
+packages/
+!packages/repositories.config

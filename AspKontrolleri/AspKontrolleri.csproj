@@ -68,8 +68,68 @@
   </ItemGroup>
   <ItemGroup>
     <Content Include="Web.config" />
+    <Content Include="Default.aspx" />
+    <Content Include="HesapMakinesi.aspx" />
+    <Content Include="KayitFormu.aspx" />
+    <Content Include="YapilacaklarListesi.aspx" />
+    <Content Include="UrunKatalogu.aspx" />
+    <Content Include="QuizUygulamasi.aspx" />
+    <Content Include="Site.Master" />
+    <Content Include="Content\Site.css" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Default.aspx.cs">
+      <DependentUpon>Default.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Default.aspx.designer.cs">
+      <DependentUpon>Default.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="HesapMakinesi.aspx.cs">
+      <DependentUpon>HesapMakinesi.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="HesapMakinesi.aspx.designer.cs">
+      <DependentUpon>HesapMakinesi.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="KayitFormu.aspx.cs">
+      <DependentUpon>KayitFormu.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="KayitFormu.aspx.designer.cs">
+      <DependentUpon>KayitFormu.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="YapilacaklarListesi.aspx.cs">
+      <DependentUpon>YapilacaklarListesi.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="YapilacaklarListesi.aspx.designer.cs">
+      <DependentUpon>YapilacaklarListesi.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UrunKatalogu.aspx.cs">
+      <DependentUpon>UrunKatalogu.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UrunKatalogu.aspx.designer.cs">
+      <DependentUpon>UrunKatalogu.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="QuizUygulamasi.aspx.cs">
+      <DependentUpon>QuizUygulamasi.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="QuizUygulamasi.aspx.designer.cs">
+      <DependentUpon>QuizUygulamasi.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Site.Master.cs">
+      <DependentUpon>Site.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Site.Master.designer.cs">
+      <DependentUpon>Site.Master</DependentUpon>
+    </Compile>
+    <Compile Include="Models\Gorev.cs" />
+    <Compile Include="Models\Soru.cs" />
+    <Compile Include="Models\Urun.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <ItemGroup>

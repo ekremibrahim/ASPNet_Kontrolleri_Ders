@@ -1,0 +1,31 @@
+<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.Master.cs" Inherits="AspKontrolleri.SiteMaster" %>
+
+<!DOCTYPE html>
+<html lang="tr">
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title></title>
+    <link href="~/Content/Site.css" rel="stylesheet" runat="server" />
+</head>
+<body>
+    <form id="form1" runat="server">
+        <header class="ust-bar">
+            <a class="logo" href="Default.aspx">ASP.NET Kontrolleri</a>
+            <nav>
+                <a href="HesapMakinesi.aspx">Hesap Makinesi</a>
+                <a href="KayitFormu.aspx">Kayıt Formu</a>
+                <a href="YapilacaklarListesi.aspx">Yapılacaklar</a>
+                <a href="UrunKatalogu.aspx">Ürün Kataloğu</a>
+                <a href="QuizUygulamasi.aspx">Quiz</a>
+            </nav>
+        </header>
+        <main class="icerik">
+            <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+        </main>
+        <footer class="alt-bar">
+            ASP.NET Web Forms kontrolleri ders projeleri
+        </footer>
+    </form>
+</body>
+</html>
